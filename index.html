@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nabil Coffee | Premium Roastery</title>
+    <meta name="description" content="Rasakan kopi premium terbaik di Aurum Coffee.">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- navigasi -->
+    <nav>
+        <a href="#" class="logo">
+            <img src="images/logo.png" alt="Nabil Coffee Logo">
+            <span>Nabil Coffee</span>
+        </a>
+        <ul class="nav-links">
+            <li><a href="#home">Beranda</a></li>
+            <li><a href="#menu">Katalog</a></li>
+            <li><a href="#about">Tentang Kami</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section/class -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Seni Seduh <span>Sempurna</span></h1>
+            <p>Nikmati pengalaman kopi premium dengan biji kopi pilihan terbaik yang diseduh oleh barista profesional kami.</p>
+            <a href="#menu" class="btn btn-primary">Lihat Katalog</a>
+        </div>
+    </section>
+
+    <!-- Katalog Section -->
+    <section id="menu" class="catalog">
+        <h2>Katalog <span>Produk</span></h2>
+        
+        <div class="catalog-filter">
+            <button class="filter-btn active" data-filter="all">Semua</button>
+            <button class="filter-btn" data-filter="hot">Hot Coffee</button>
+            <button class="filter-btn" data-filter="cold">Cold Brew</button>
+        </div>
+
+        <div class="products-grid" id="products-container">
+            <!-- produknya disini ditarik sama js-->
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="logo" style="justify-content: center; margin-bottom: 1rem;">
+            <img src="images/logo.png" alt="Aurum Coffee Logo" style="height: 50px;">
+        </div>
+        <h2>Aurum <span>Coffee</span></h2>
+        <p class="footer-text">Jl. Slamet Riyadi, Surakarta</p>
+        <p class="footer-text">&copy; 2026 Nabil Coffee. All rights reserved.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
